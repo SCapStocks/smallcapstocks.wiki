@@ -1,6 +1,6 @@
 **Why to Consider Small Cap Stocks**
 
-https://www.aaapennystocks.com/wp-content/uploads/2016/04/logo.png
+![](https://www.aaapennystocks.com/wp-content/uploads/2016/04/logo.png)
 
 [Small Cap Stocks](https://www.aaapennystocks.com/small-cap-stocks/) is a term that is quite common among those who like to invest in the stock market. These stocks represent companies with a market capitalization. There are several thing attributed with these stocks and we will be discussing some out of them. Here, it is important to note that there is no mechanism available to determine and differentiate between large or small cap stocks as it is done on the basis of estimation and studies. Numerous sources are available from where investors can find out the required information about the availability of such stocks. A number of financial experts analyze, write and share their views about this subject.
  
